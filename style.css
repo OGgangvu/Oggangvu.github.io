@@ -556,3 +556,45 @@ header.top nav a {
   font-weight: 600 !important;
   font-size: 15px !important;
 }
+
+/* Discord-branded buttons across every page */
+a[href*="discord.gg"],
+a[href*="discord.com"] {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 24px !important;
+  border: 1px solid #7983ff !important;
+  border-radius: 12px !important;
+  background: linear-gradient(135deg, #5865F2 0%, #4752C4 100%) !important;
+  color: #fff !important;
+  font-family: 'Montserrat', Arial, sans-serif !important;
+  font-weight: 700 !important;
+  letter-spacing: .1px;
+  text-decoration: none !important;
+  box-shadow: 0 7px 20px rgba(88, 101, 242, .25), inset 0 1px 0 rgba(255,255,255,.16) !important;
+  transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+}
+a[href*="discord.gg"]::before,
+a[href*="discord.com"]::before {
+  content: "";
+  display: inline-block;
+  flex: 0 0 20px;
+  width: 20px;
+  height: 20px;
+  background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M19.7 5.3A18.8 18.8 0 0 0 15 3.8l-.6 1.2a17.2 17.2 0 0 0-4.8 0L9 3.8a18.8 18.8 0 0 0-4.7 1.5C1.3 9.7.5 14 .9 18.2a19 19 0 0 0 5.8 2.9l1.2-2a12 12 0 0 1-1.9-.9l.5-.4a13.6 13.6 0 0 0 11 0l.5.4-1.9.9 1.2 2a19 19 0 0 0 5.8-2.9c.5-4.9-.8-9.1-3.4-12.9ZM8.7 15.6c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2Zm6.6 0c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2Z'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M19.7 5.3A18.8 18.8 0 0 0 15 3.8l-.6 1.2a17.2 17.2 0 0 0-4.8 0L9 3.8a18.8 18.8 0 0 0-4.7 1.5C1.3 9.7.5 14 .9 18.2a19 19 0 0 0 5.8 2.9l1.2-2a12 12 0 0 1-1.9-.9l.5-.4a13.6 13.6 0 0 0 11 0l.5.4-1.9.9 1.2 2a19 19 0 0 0 5.8-2.9c.5-4.9-.8-9.1-3.4-12.9ZM8.7 15.6c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2Zm6.6 0c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2Z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+a[href*="discord.gg"]:hover,
+a[href*="discord.com"]:hover {
+  color: #fff !important;
+  background: linear-gradient(135deg, #6b76ff 0%, #5865F2 100%) !important;
+  border-color: #aab0ff !important;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(88, 101, 242, .4) !important;
+}
+@media (max-width: 760px) {
+  header nav a[href*="discord.gg"], header nav a[href*="discord.com"] { padding: 9px 15px !important; }
+}
