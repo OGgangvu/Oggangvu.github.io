@@ -11,84 +11,152 @@
 <link rel="icon" href="../assets/favicon.svg">
 <link rel="stylesheet" href="../assets/style.css">
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 <style>
+/* Global typography */
+body,
+body p,
+body li {
+  font-family: 'Montserrat', Arial, sans-serif !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Cinzel', Georgia, serif !important;
+  font-weight: 700 !important;
+}
+
+header.top .brand,
+header.top .brand span {
+  font-family: 'Cinzel', Georgia, serif !important;
+  font-weight: 700 !important;
+  letter-spacing: 1.5px !important;
+}
+
+header.top nav a {
+  font-family: 'Montserrat', Arial, sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 500 !important;
+}
+
+header.top nav a.join {
+  font-weight: 600 !important;
+}
+
+/* BM Hero */
 .bm-hero {
-  position:relative;
-  overflow:hidden;
-  min-height:590px;
-  display:grid;
+  position: relative;
+  overflow: hidden;
+  min-height: 590px;
+  display: grid;
   grid-template-columns: minmax(0,1fr) minmax(280px,1.2fr) minmax(0,1fr);
-  align-items:center;
-  gap:10px;
-  padding:45px 0;
-  border:1px solid #78531d;
-  border-radius:22px;
-  background:radial-gradient(ellipse at center,#241708,#080706 70%);
-  box-shadow:0 20px 65px #000;
+  align-items: center;
+  gap: 10px;
+  padding: 45px 0;
+  border: 1px solid #78531d;
+  border-radius: 22px;
+  background: radial-gradient(ellipse at center,#241708,#080706 70%);
+  box-shadow: 0 20px 65px #000;
 }
+
 .bm-hero .avatar {
-  width:100%;
-  height:520px;
-  object-fit:contain;
-  object-position:center bottom;
-  align-self:end;
+  width: 100%;
+  height: 520px;
+  object-fit: contain;
+  object-position: center bottom;
+  align-self: end;
 }
+
 .bm-copy {
-  text-align:center;
-  position:relative;
-  z-index:2;
-  padding:25px 0;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+  padding: 25px 0;
 }
+
 .bm-copy h1 {
-  color:#f5d99e;
-  font: bold clamp(36px,4vw,58px)/1.1 Georgia,serif;
-  margin:22px 0;
+  color: #f5d99e;
+  font-size: clamp(36px,4vw,58px);
+  line-height: 1.1;
+  margin: 22px 0;
 }
+
 .bm-copy p {
-  color:#d7cbb7;
-  font-size:17px;
-  line-height:1.8;
+  color: #d7cbb7;
+  font-size: 17px;
+  line-height: 1.8;
 }
-.bm-copy .btn { margin-top:20px; }
-.bm-section { margin-top:55px; }
+
+.bm-copy .btn {
+  margin-top: 20px;
+}
+
+.bm-section {
+  margin-top: 55px;
+}
+
 .bm-section > h2 {
-  color:#f5d99e;
-  font: bold 34px Georgia,serif;
-  text-align:center;
+  color: #f5d99e;
+  font-size: 34px;
+  text-align: center;
 }
+
 .bm-section > p {
-  color:#c9bdab;
-  text-align:center;
-  max-width:750px;
-  margin:15px auto 30px;
+  color: #c9bdab;
+  text-align: center;
+  max-width: 750px;
+  margin: 15px auto 30px;
 }
+
 .bm-cards {
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:20px;
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 20px;
 }
-.bm-cards .card { min-height:220px; }
+
+.bm-cards .card {
+  min-height: 220px;
+}
+
+.bm-cards .card h2 {
+  font-size: 23px;
+}
+
 .bm-cta {
-  text-align:center;
-  padding:45px 20px;
-  margin-top:45px;
-  border:1px solid #9c702b;
-  border-radius:18px;
-  background:linear-gradient(135deg,#211608,#090807);
+  text-align: center;
+  padding: 45px 20px;
+  margin-top: 45px;
+  border: 1px solid #9c702b;
+  border-radius: 18px;
+  background: linear-gradient(135deg,#211608,#090807);
 }
+
 .bm-cta h2 {
-  color:#f5d99e;
-  font: bold 32px Georgia,serif;
+  color: #f5d99e;
+  font-size: 32px;
 }
+
 @media(max-width:760px) {
   .bm-hero {
-    grid-template-columns:1fr 1fr;
-    padding:20px 10px;
-    min-height:0;
+    grid-template-columns: 1fr 1fr;
+    padding: 20px 10px;
+    min-height: 0;
   }
-  .bm-copy { grid-column:1/-1; grid-row:1; }
-  .bm-hero .avatar { height:300px; }
-  .bm-cards { grid-template-columns:1fr; }
+
+  .bm-copy {
+    grid-column: 1/-1;
+    grid-row: 1;
+  }
+
+  .bm-hero .avatar {
+    height: 300px;
+  }
+
+  .bm-cards {
+    grid-template-columns: 1fr;
+  }
 }
 </style>
 </head>
@@ -100,12 +168,14 @@
     <img src="../assets/ogs-logo.webp" alt="OG's of IMVU logo">
     <span>OG'S OF IMVU</span>
   </a>
+
   <nav>
     <a href="../">Home</a>
     <a href="../community/">Community</a>
     <a href="./">BM Topics</a>
     <a href="../triggers/">Triggers</a>
     <a href="../guides/">Guides</a>
+    <a href="../sergio-vubm/">Sergio.vubm</a>
     <a class="join" href="https://discord.gg/B8vbpXzwug">Join Discord ↗</a>
   </nav>
 </header>
@@ -113,16 +183,20 @@
 <main>
 
 <section class="bm-hero">
+
   <img class="avatar" src="../assets/triggers-male.png"
        alt="Male IMVU style community avatar">
 
   <div class="bm-copy">
     <p class="eyebrow">18+ COMMUNITY · IMVU · BM TOPICS</p>
+
     <h1>Explore the<br>IMVU BM World.</h1>
+
     <p>
       Discover creator discussions, connect with IMVU
       members and explore community topics with OG's of IMVU.
     </p>
+
     <a class="btn" href="https://discord.gg/B8vbpXzwug">
       Join Our Community ↗
     </a>
@@ -130,16 +204,20 @@
 
   <img class="avatar" src="../assets/triggers-female.png"
        alt="Female IMVU style community avatar">
+
 </section>
 
 <section class="bm-section">
+
   <h2>Explore Our BM Community</h2>
+
   <p>
     Connect with adult IMVU users and discover discussions
     around creators, products and community culture.
   </p>
 
   <div class="bm-cards">
+
     <article class="card">
       <h2>Creator Discussions</h2>
       <p>Connect with members and discuss IMVU creator topics and discoveries.</p>
@@ -154,11 +232,14 @@
       <h2>Community Connections</h2>
       <p>Meet other IMVU users, exchange ideas and grow your network.</p>
     </article>
+
   </div>
 </section>
 
 <section class="content bm-section">
+
   <h2>What Is the IMVU BM Community?</h2>
+
   <p>
     IMVU BM is a topic discussed within parts of the IMVU
     community. OG's of IMVU provides an independent space
@@ -166,19 +247,25 @@
   </p>
 
   <h2>Community Guidelines</h2>
+
   <p>
     This community is intended for adults aged 18 and over.
     Members must respect each other and follow Discord rules
     and applicable platform policies.
   </p>
+
 </section>
 
 <section class="bm-cta">
+
   <h2>Become Part of OG's of IMVU</h2>
+
   <p>Meet the community. Share discoveries. Stay connected.</p>
+
   <a class="btn" href="https://discord.gg/B8vbpXzwug">
     Join Discord ↗
   </a>
+
 </section>
 
 <p class="disclaimer">
@@ -190,11 +277,13 @@
 
 <footer>
   <p>© OG's of IMVU · Independent IMVU Community</p>
+
   <p>
     <a href="../">Home</a> ·
     <a href="../community/">Community</a> ·
     <a href="../triggers/">Triggers</a> ·
-    <a href="../guides/">Guides</a>
+    <a href="../guides/">Guides</a> ·
+    <a href="../sergio-vubm/">Sergio.vubm</a>
   </p>
 </footer>
 
