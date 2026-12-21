@@ -11,82 +11,142 @@
 <link rel="icon" href="../assets/favicon.svg">
 <link rel="stylesheet" href="../assets/style.css">
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 <style>
+/* Global typography */
+body,
+body p,
+body li {
+  font-family: 'Montserrat', Arial, sans-serif !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Cinzel', Georgia, serif !important;
+  font-weight: 700 !important;
+}
+
+header.top .brand,
+header.top .brand span {
+  font-family: 'Cinzel', Georgia, serif !important;
+  font-weight: 700 !important;
+  letter-spacing: 1.5px !important;
+}
+
+header.top nav a {
+  font-family: 'Montserrat', Arial, sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 500 !important;
+}
+
+header.top nav a.join {
+  font-weight: 600 !important;
+}
+
+/* Community hero */
 .community-hero {
-  display:grid;
-  grid-template-columns:1fr 1.25fr 1fr;
-  align-items:center;
-  gap:8px;
-  min-height:570px;
-  padding:35px 8px;
-  overflow:hidden;
-  border:1px solid #78531d;
-  border-radius:22px;
-  background:radial-gradient(ellipse at center,#2a1a08,#080706 72%);
-  box-shadow:0 20px 65px #000;
+  display: grid;
+  grid-template-columns: 1fr 1.25fr 1fr;
+  align-items: center;
+  gap: 8px;
+  min-height: 570px;
+  padding: 35px 8px;
+  overflow: hidden;
+  border: 1px solid #78531d;
+  border-radius: 22px;
+  background: radial-gradient(ellipse at center,#2a1a08,#080706 72%);
+  box-shadow: 0 20px 65px #000;
 }
+
 .community-hero .avatar {
-  width:100%;
-  height:490px;
-  object-fit:contain;
-  object-position:center bottom;
+  width: 100%;
+  height: 490px;
+  object-fit: contain;
+  object-position: center bottom;
 }
+
 .community-copy {
-  text-align:center;
-  padding:20px 0;
+  text-align: center;
+  padding: 20px 0;
 }
+
 .community-copy h1 {
-  color:#f5d99e;
-  font: bold clamp(34px,4vw,54px)/1.12 Georgia,serif;
+  color: #f5d99e;
+  font-size: clamp(34px,4vw,54px);
+  line-height: 1.12;
 }
+
 .community-copy p {
-  color:#d7cbb7;
-  line-height:1.8;
+  color: #d7cbb7;
+  line-height: 1.8;
 }
+
 .community-section {
-  margin-top:55px;
-  text-align:center;
+  margin-top: 55px;
+  text-align: center;
 }
+
 .community-section > h2 {
-  color:#f5d99e;
-  font: bold 34px Georgia,serif;
+  color: #f5d99e;
+  font-size: 34px;
 }
+
 .community-section > p {
-  color:#c9bdab;
-  max-width:720px;
-  margin:15px auto 30px;
+  color: #c9bdab;
+  max-width: 720px;
+  margin: 15px auto 30px;
 }
+
 .community-cards {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:20px;
-  text-align:left;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+  text-align: left;
 }
-.community-cards .card { min-height:210px; }
+
+.community-cards .card {
+  min-height: 210px;
+}
+
+.community-cards .card h2 {
+  font-size: 23px;
+}
+
 .community-cta {
-  text-align:center;
-  padding:45px 20px;
-  margin-top:45px;
-  border:1px solid #9c702b;
-  border-radius:18px;
-  background:linear-gradient(135deg,#211608,#090807);
+  text-align: center;
+  padding: 45px 20px;
+  margin-top: 45px;
+  border: 1px solid #9c702b;
+  border-radius: 18px;
+  background: linear-gradient(135deg,#211608,#090807);
 }
+
 .community-cta h2 {
-  color:#f5d99e;
-  font: bold 32px Georgia,serif;
+  color: #f5d99e;
+  font-size: 32px;
 }
+
 @media(max-width:760px) {
   .community-hero {
-    grid-template-columns:1fr 1fr;
-    min-height:0;
-    padding:15px 8px;
+    grid-template-columns: 1fr 1fr;
+    min-height: 0;
+    padding: 15px 8px;
   }
+
   .community-copy {
-    grid-column:1/-1;
-    grid-row:1;
+    grid-column: 1/-1;
+    grid-row: 1;
   }
-  .community-hero .avatar { height:290px; }
-  .community-cards { grid-template-columns:1fr; }
+
+  .community-hero .avatar {
+    height: 290px;
+  }
+
+  .community-cards {
+    grid-template-columns: 1fr;
+  }
 }
 </style>
 </head>
@@ -98,12 +158,14 @@
     <img src="../assets/ogs-logo.webp" alt="OG's of IMVU logo">
     <span>OG'S OF IMVU</span>
   </a>
+
   <nav>
     <a href="../">Home</a>
     <a href="./">Community</a>
     <a href="../bm-community/">BM Topics</a>
     <a href="../triggers/">Triggers</a>
     <a href="../guides/">Guides</a>
+    <a href="../sergio-vubm/">Sergio.vubm</a>
     <a class="join" href="https://discord.gg/B8vbpXzwug">Join Discord ↗</a>
   </nav>
 </header>
@@ -118,11 +180,14 @@
 
   <div class="community-copy">
     <p class="eyebrow">18+ COMMUNITY · FRIENDS · CONNECTIONS</p>
+
     <h1>Find Your People.<br>Join The Community.</h1>
+
     <p>
       Connect with IMVU users, make new friends,
       share discoveries and become part of OG's of IMVU.
     </p>
+
     <a class="btn" href="https://discord.gg/B8vbpXzwug">
       Join Our Community ↗
     </a>
@@ -135,7 +200,9 @@
 </section>
 
 <section class="community-section">
+
   <h2>Discover Our Community</h2>
+
   <p>
     A place for adult IMVU users to connect,
     share interests and enjoy conversations with other members.
@@ -171,26 +238,35 @@
 </section>
 
 <section class="content community-section">
+
   <h2>Welcome to OG's of IMVU</h2>
+
   <p>
     OG's of IMVU is an independent Discord community
     where adult IMVU users can connect and participate
     in conversations around IMVU culture.
   </p>
+
   <h2>Community Guidelines</h2>
+
   <p>
     This community is intended for adults aged 18 and over.
     Respect other members and follow Discord rules
     and applicable platform policies.
   </p>
+
 </section>
 
 <section class="community-cta">
+
   <h2>Your Community Is Waiting</h2>
+
   <p>Meet people. Share interests. Stay connected.</p>
+
   <a class="btn" href="https://discord.gg/B8vbpXzwug">
     Join OG's of IMVU ↗
   </a>
+
 </section>
 
 <p class="disclaimer">
@@ -202,11 +278,13 @@
 
 <footer>
   <p>© OG's of IMVU · Independent IMVU Community</p>
+
   <p>
     <a href="../">Home</a> ·
     <a href="../bm-community/">BM Topics</a> ·
     <a href="../triggers/">Triggers</a> ·
-    <a href="../guides/">Guides</a>
+    <a href="../guides/">Guides</a> ·
+    <a href="../sergio-vubm/">Sergio.vubm</a>
   </p>
 </footer>
 
