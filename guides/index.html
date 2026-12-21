@@ -11,82 +11,144 @@
 <link rel="icon" href="../assets/favicon.svg">
 <link rel="stylesheet" href="../assets/style.css">
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 <style>
+/* Global typography */
+body,
+body p,
+body li {
+  font-family: 'Montserrat', Arial, sans-serif !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Cinzel', Georgia, serif !important;
+  font-weight: 700 !important;
+}
+
+header.top .brand,
+header.top .brand span {
+  font-family: 'Cinzel', Georgia, serif !important;
+  font-weight: 700 !important;
+  letter-spacing: 1.5px !important;
+}
+
+header.top nav a {
+  font-family: 'Montserrat', Arial, sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 500 !important;
+}
+
+header.top nav a.join {
+  font-weight: 600 !important;
+}
+
+/* Guide hero */
 .guide-hero {
-  display:grid;
-  grid-template-columns:1fr 1.25fr 1fr;
-  align-items:center;
-  gap:8px;
-  min-height:530px;
-  padding:30px 8px;
-  overflow:hidden;
-  border:1px solid #78531d;
-  border-radius:22px;
-  background:radial-gradient(ellipse at center,#2a1a08,#080706 72%);
-  box-shadow:0 20px 65px #000;
+  display: grid;
+  grid-template-columns: 1fr 1.25fr 1fr;
+  align-items: center;
+  gap: 8px;
+  min-height: 530px;
+  padding: 30px 8px;
+  overflow: hidden;
+  border: 1px solid #78531d;
+  border-radius: 22px;
+  background: radial-gradient(ellipse at center,#2a1a08,#080706 72%);
+  box-shadow: 0 20px 65px #000;
 }
+
 .guide-hero .avatar {
-  width:100%;
-  height:450px;
-  object-fit:contain;
-  object-position:center bottom;
+  width: 100%;
+  height: 450px;
+  object-fit: contain;
+  object-position: center bottom;
 }
+
 .guide-copy {
-  text-align:center;
-  padding:20px 0;
+  text-align: center;
+  padding: 20px 0;
 }
+
 .guide-copy h1 {
-  color:#f5d99e;
-  font: bold clamp(34px,4vw,54px)/1.12 Georgia,serif;
+  color: #f5d99e;
+  font-family: 'Cinzel', Georgia, serif !important;
+  font-size: clamp(34px,4vw,54px);
+  line-height: 1.12;
 }
+
 .guide-copy p {
-  color:#d7cbb7;
-  line-height:1.8;
+  color: #d7cbb7;
+  line-height: 1.8;
+  font-family: 'Montserrat', Arial, sans-serif !important;
 }
+
 .guide-section {
-  margin-top:55px;
-  text-align:center;
+  margin-top: 55px;
+  text-align: center;
 }
+
 .guide-section > h2 {
-  color:#f5d99e;
-  font: bold 34px Georgia,serif;
+  color: #f5d99e;
+  font-size: 34px;
 }
+
 .guide-section > p {
-  color:#c9bdab;
-  max-width:740px;
-  margin:15px auto 30px;
+  color: #c9bdab;
+  max-width: 740px;
+  margin: 15px auto 30px;
 }
+
 .guide-cards {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:20px;
-  text-align:left;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+  text-align: left;
 }
-.guide-cards .card { min-height:220px; }
+
+.guide-cards .card {
+  min-height: 220px;
+}
+
+.guide-cards .card h2 {
+  font-size: 23px;
+}
+
 .guide-cta {
-  text-align:center;
-  padding:45px 20px;
-  margin-top:45px;
-  border:1px solid #9c702b;
-  border-radius:18px;
-  background:linear-gradient(135deg,#211608,#090807);
+  text-align: center;
+  padding: 45px 20px;
+  margin-top: 45px;
+  border: 1px solid #9c702b;
+  border-radius: 18px;
+  background: linear-gradient(135deg,#211608,#090807);
 }
+
 .guide-cta h2 {
-  color:#f5d99e;
-  font: bold 32px Georgia,serif;
+  color: #f5d99e;
+  font-size: 32px;
 }
+
 @media(max-width:760px) {
   .guide-hero {
-    grid-template-columns:1fr 1fr;
-    min-height:0;
-    padding:15px 8px;
+    grid-template-columns: 1fr 1fr;
+    min-height: 0;
+    padding: 15px 8px;
   }
+
   .guide-copy {
-    grid-column:1/-1;
-    grid-row:1;
+    grid-column: 1/-1;
+    grid-row: 1;
   }
-  .guide-hero .avatar { height:280px; }
-  .guide-cards { grid-template-columns:1fr; }
+
+  .guide-hero .avatar {
+    height: 280px;
+  }
+
+  .guide-cards {
+    grid-template-columns: 1fr;
+  }
 }
 </style>
 </head>
@@ -98,12 +160,14 @@
     <img src="../assets/ogs-logo.webp" alt="OG's of IMVU logo">
     <span>OG'S OF IMVU</span>
   </a>
+
   <nav>
     <a href="../">Home</a>
     <a href="../community/">Community</a>
     <a href="../bm-community/">BM Topics</a>
     <a href="../triggers/">Triggers</a>
     <a href="./">Guides</a>
+    <a href="../sergio-vubm/">Sergio.vubm</a>
     <a class="join" href="https://discord.gg/B8vbpXzwug">Join Discord ↗</a>
   </nav>
 </header>
@@ -118,11 +182,14 @@
 
   <div class="guide-copy">
     <p class="eyebrow">IMVU · KNOWLEDGE · COMMUNITY</p>
+
     <h1>Learn More.<br>Explore IMVU.</h1>
+
     <p>
       Explore helpful IMVU guides, discover community
       resources and connect with experienced members.
     </p>
+
     <a class="btn" href="https://discord.gg/B8vbpXzwug">
       Join Our Community ↗
     </a>
@@ -135,7 +202,9 @@
 </section>
 
 <section class="guide-section">
+
   <h2>Explore IMVU Resources</h2>
+
   <p>
     Discover useful topics and exchange knowledge
     with other members of the IMVU community.
@@ -174,7 +243,9 @@
 </section>
 
 <section class="content guide-section">
+
   <h2>Learn and Share</h2>
+
   <p>
     OG's of IMVU brings together members who enjoy
     discussing IMVU, sharing discoveries and helping
@@ -182,18 +253,24 @@
   </p>
 
   <h2>Community Resources</h2>
+
   <p>
     Our Discord community is a place to exchange ideas,
     ask questions and discover useful information.
   </p>
+
 </section>
 
 <section class="guide-cta">
+
   <h2>Learn Together. Connect Together.</h2>
+
   <p>Become part of the OG's of IMVU community.</p>
+
   <a class="btn" href="https://discord.gg/B8vbpXzwug">
     Join Discord ↗
   </a>
+
 </section>
 
 <p class="disclaimer">
@@ -205,11 +282,13 @@
 
 <footer>
   <p>© OG's of IMVU · Independent IMVU Community</p>
+
   <p>
     <a href="../">Home</a> ·
     <a href="../community/">Community</a> ·
     <a href="../bm-community/">BM Topics</a> ·
-    <a href="../triggers/">Triggers</a>
+    <a href="../triggers/">Triggers</a> ·
+    <a href="../sergio-vubm/">Sergio.vubm</a>
   </p>
 </footer>
 
