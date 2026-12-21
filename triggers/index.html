@@ -3,77 +3,283 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
   <title>IMVU Triggers Community | OG's of IMVU</title>
   <meta name="description" content="Explore IMVU trigger-related discussions and connect with adult IMVU users in the OG's of IMVU Discord community.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://oggangvu.github.io/triggers/">
   <link rel="icon" href="../assets/favicon.svg">
   <link rel="stylesheet" href="../assets/style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
   <style>
-    .trigger-hero{
-      position:relative;isolation:isolate;overflow:hidden;
-      max-width:1400px;min-height:600px;
-      display:grid;grid-template-columns:minmax(0,1fr) minmax(360px,1.15fr) minmax(0,1fr);
-      align-items:end;gap:18px;margin:18px auto 34px;padding:28px 28px 0;
-      background:radial-gradient(ellipse at 50% 42%,#38240d 0,#120d07 48%,#070707 82%);
-      border:1px solid #78531d;border-radius:20px;box-shadow:0 20px 55px #0009;
+    /* Global typography */
+    body,
+    body p,
+    body li {
+      font-family: 'Montserrat', Arial, sans-serif !important;
     }
-    .trigger-avatar{
-      display:block;width:100%;max-width:390px;height:520px;
-      object-fit:contain;object-position:center bottom;align-self:end;
-      justify-self:center;filter:drop-shadow(0 14px 28px #000d);
-      transform:none!important;
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Cinzel', Georgia, serif !important;
+      font-weight: 700 !important;
     }
-    .trigger-copy{position:relative;z-index:1;text-align:center;align-self:center;padding:55px 10px 65px;min-width:0}
-    .trigger-copy h1{font-family:Georgia,serif;font-size:clamp(36px,4vw,60px);line-height:1.08;color:#f5d99e;text-shadow:0 3px 25px #d49a3d55;margin:18px 0}
-    .trigger-copy .lead{font-size:18px;color:#e0d4c0;line-height:1.7}
-    .trigger-copy .btn{margin-top:16px}
-    .trigger-cards{margin-top:26px}
-    @media(max-width:900px){
-      .trigger-hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:unset;padding:12px 12px 0;gap:0}
-      .trigger-copy{grid-column:1/-1;grid-row:1;padding:42px 18px 20px}
-      .trigger-avatar{height:390px;max-width:330px}
-      .trigger-avatar.male{grid-column:1;grid-row:2}
-      .trigger-avatar.female{grid-column:2;grid-row:2}
+
+    header.top .brand,
+    header.top .brand span {
+      font-family: 'Cinzel', Georgia, serif !important;
+      font-weight: 700 !important;
+      letter-spacing: 1.5px !important;
     }
-    @media(max-width:520px){
-      .trigger-hero{padding:8px 6px 0}
-      .trigger-copy{padding:34px 12px 12px}
-      .trigger-copy h1{font-size:34px}
-      .trigger-copy .lead{font-size:15px}
-      .trigger-avatar{height:280px;max-width:100%}
+
+    header.top nav a {
+      font-family: 'Montserrat', Arial, sans-serif !important;
+      font-size: 15px !important;
+      font-weight: 500 !important;
+    }
+
+    header.top nav a.join {
+      font-weight: 600 !important;
+    }
+
+    /* Trigger hero */
+    .trigger-hero {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      max-width: 1400px;
+      min-height: 600px;
+      display: grid;
+      grid-template-columns: minmax(0,1fr) minmax(360px,1.15fr) minmax(0,1fr);
+      align-items: end;
+      gap: 18px;
+      margin: 18px auto 34px;
+      padding: 28px 28px 0;
+      background: radial-gradient(ellipse at 50% 42%,#38240d 0,#120d07 48%,#070707 82%);
+      border: 1px solid #78531d;
+      border-radius: 20px;
+      box-shadow: 0 20px 55px #0009;
+    }
+
+    .trigger-avatar {
+      display: block;
+      width: 100%;
+      max-width: 390px;
+      height: 520px;
+      object-fit: contain;
+      object-position: center bottom;
+      align-self: end;
+      justify-self: center;
+      filter: drop-shadow(0 14px 28px #000d);
+      transform: none !important;
+    }
+
+    .trigger-copy {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      align-self: center;
+      padding: 55px 10px 65px;
+      min-width: 0;
+    }
+
+    .trigger-copy h1 {
+      font-family: 'Cinzel', Georgia, serif !important;
+      font-size: clamp(36px,4vw,60px);
+      line-height: 1.08;
+      color: #f5d99e;
+      text-shadow: 0 3px 25px #d49a3d55;
+      margin: 18px 0;
+    }
+
+    .trigger-copy .lead {
+      font-family: 'Montserrat', Arial, sans-serif !important;
+      font-size: 18px;
+      color: #e0d4c0;
+      line-height: 1.7;
+    }
+
+    .trigger-copy .btn {
+      margin-top: 16px;
+    }
+
+    .trigger-cards {
+      margin-top: 26px;
+    }
+
+    @media(max-width:900px) {
+      .trigger-hero {
+        grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+        min-height: unset;
+        padding: 12px 12px 0;
+        gap: 0;
+      }
+
+      .trigger-copy {
+        grid-column: 1/-1;
+        grid-row: 1;
+        padding: 42px 18px 20px;
+      }
+
+      .trigger-avatar {
+        height: 390px;
+        max-width: 330px;
+      }
+
+      .trigger-avatar.male {
+        grid-column: 1;
+        grid-row: 2;
+      }
+
+      .trigger-avatar.female {
+        grid-column: 2;
+        grid-row: 2;
+      }
+    }
+
+    @media(max-width:520px) {
+      .trigger-hero {
+        padding: 8px 6px 0;
+      }
+
+      .trigger-copy {
+        padding: 34px 12px 12px;
+      }
+
+      .trigger-copy h1 {
+        font-size: 34px;
+      }
+
+      .trigger-copy .lead {
+        font-size: 15px;
+      }
+
+      .trigger-avatar {
+        height: 280px;
+        max-width: 100%;
+      }
     }
   </style>
 </head>
+
 <body>
+
 <header class="top">
-  <a class="brand" href="../"><img src="../assets/ogs-logo.webp" alt="OG's of IMVU logo"><span>OG'S OF IMVU</span></a>
+  <a class="brand" href="../">
+    <img src="../assets/ogs-logo.webp" alt="OG's of IMVU logo">
+    <span>OG'S OF IMVU</span>
+  </a>
+
   <nav>
-    <a href="../">Home</a><a href="../community/">Community</a><a href="../bm-community/">BM Topics</a><a href="./">Triggers</a><a href="../guides/">Guides</a><a class="join" href="https://discord.gg/B8vbpXzwug">Join Discord ↗</a>
+    <a href="../">Home</a>
+    <a href="../community/">Community</a>
+    <a href="../bm-community/">BM Topics</a>
+    <a href="./">Triggers</a>
+    <a href="../guides/">Guides</a>
+    <a href="../sergio-vubm/">Sergio.vubm</a>
+    <a class="join" href="https://discord.gg/B8vbpXzwug">Join Discord ↗</a>
   </nav>
 </header>
+
 <main>
+
   <section class="trigger-hero" aria-label="OG's of IMVU triggers community">
-    <img class="trigger-avatar male" src="../assets/triggers-male.png" alt="Stylized adult male IMVU-inspired avatar in black leather and gold streetwear">
+
+    <img class="trigger-avatar male"
+         src="../assets/triggers-male.png"
+         alt="Stylized adult male IMVU-inspired avatar in black leather and gold streetwear">
+
     <div class="trigger-copy">
       <p class="eyebrow">18+ COMMUNITY · IMVU · DISCUSSIONS</p>
+
       <h1>Explore the World of<br>IMVU Triggers.</h1>
-      <p class="lead">Connect with adult IMVU users, discover trigger-related discussions and become part of the OG's of IMVU community.</p>
-      <a class="btn" href="https://discord.gg/B8vbpXzwug">Join Our Community ↗</a>
+
+      <p class="lead">
+        Connect with adult IMVU users, discover trigger-related discussions
+        and become part of the OG's of IMVU community.
+      </p>
+
+      <a class="btn" href="https://discord.gg/B8vbpXzwug">
+        Join Our Community ↗
+      </a>
     </div>
-    <img class="trigger-avatar female" src="../assets/triggers-female.png" alt="Stylized curvy adult female IMVU-inspired avatar in black fashion with gold accessories">
+
+    <img class="trigger-avatar female"
+         src="../assets/triggers-female.png"
+         alt="Stylized curvy adult female IMVU-inspired avatar in black fashion with gold accessories">
+
   </section>
+
   <section class="cards trigger-cards">
-    <article class="card"><h2>Trigger Discussions</h2><p>Connect with community members and participate in conversations about IMVU trigger-related topics.</p></article>
-    <article class="card"><h2>Community Connections</h2><p>Meet other IMVU users, exchange ideas and discover new community conversations.</p></article>
-    <article class="card"><h2>Join OG's of IMVU</h2><p>Become part of an independent IMVU Discord community and connect with other members.</p><a href="https://discord.gg/B8vbpXzwug">Join Discord →</a></article>
+
+    <article class="card">
+      <h2>Trigger Discussions</h2>
+      <p>
+        Connect with community members and participate in conversations
+        about IMVU trigger-related topics.
+      </p>
+    </article>
+
+    <article class="card">
+      <h2>Community Connections</h2>
+      <p>
+        Meet other IMVU users, exchange ideas and discover
+        new community conversations.
+      </p>
+    </article>
+
+    <article class="card">
+      <h2>Join OG's of IMVU</h2>
+      <p>
+        Become part of an independent IMVU Discord community
+        and connect with other members.
+      </p>
+      <a href="https://discord.gg/B8vbpXzwug">Join Discord →</a>
+    </article>
+
   </section>
+
   <section class="content">
-    <h2>About IMVU Triggers</h2><p>IMVU triggers are a topic of interest within parts of the IMVU community. OG's of IMVU offers adult members a place to connect and discuss related topics.</p>
-    <h2>Community Guidelines</h2><p>This community is intended for adults aged 18 and over. Members must respect other users and follow Discord rules and applicable platform policies.</p>
+
+    <h2>About IMVU Triggers</h2>
+
+    <p>
+      IMVU triggers are a topic of interest within parts of the IMVU
+      community. OG's of IMVU offers adult members a place to connect
+      and discuss related topics.
+    </p>
+
+    <h2>Community Guidelines</h2>
+
+    <p>
+      This community is intended for adults aged 18 and over.
+      Members must respect other users and follow Discord rules
+      and applicable platform policies.
+    </p>
+
   </section>
-  <p class="disclaimer">OG's of IMVU is an independent fan community and is not affiliated with, endorsed by, or sponsored by IMVU, Inc.</p>
+
+  <p class="disclaimer">
+    OG's of IMVU is an independent fan community and is not affiliated
+    with, endorsed by, or sponsored by IMVU, Inc.
+  </p>
+
 </main>
-<footer><p>© OG's of IMVU · Independent IMVU Community</p><p><a href="../">Home</a> · <a href="../community/">Community</a> · <a href="../bm-community/">BM Topics</a> · <a href="../guides/">Guides</a></p></footer>
+
+<footer>
+  <p>© OG's of IMVU · Independent IMVU Community</p>
+
+  <p>
+    <a href="../">Home</a> ·
+    <a href="../community/">Community</a> ·
+    <a href="../bm-community/">BM Topics</a> ·
+    <a href="../guides/">Guides</a> ·
+    <a href="../sergio-vubm/">Sergio.vubm</a>
+  </p>
+</footer>
+
 </body>
 </html>
