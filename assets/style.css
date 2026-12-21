@@ -10,3 +10,33 @@ main{max-width:1180px;margin:auto;padding:32px 22px 70px}.hero{text-align:center
 .pagehead{text-align:center;padding:55px 0 28px}.content{max-width:850px;margin:auto;padding:28px;border:1px solid #745322;border-radius:16px;background:#100e0bd9}.content h2{font-family:Georgia,serif;color:#f2d59b}.content p,.content li{color:#d3c7b5}
 footer{text-align:center;border-top:1px solid #493416;padding:28px;color:#a99b83;font-size:13px}.disclaimer{font-size:12px;color:#9e927f;margin-top:40px}
 @media(max-width:760px){.top{align-items:flex-start;flex-direction:column}.brand img{width:42px;height:42px}nav{gap:12px}nav a{font-size:13px}.cards{grid-template-columns:1fr}.poster{border-radius:10px}main{padding-left:15px;padding-right:15px}}
+
+/* Shared payment methods section */
+.payment-methods {
+  width: min(1080px, calc(100% - 36px));
+  margin: 0 auto 34px;
+  padding: clamp(25px, 4vw, 42px);
+  border: 1px solid #8c6429;
+  border-radius: 18px;
+  background: radial-gradient(ellipse at top, #211608 0%, #100d09 58%, #090807 100%);
+  box-shadow: 0 14px 38px #0008, inset 0 0 28px #bd812b12;
+  text-align: center;
+}
+.payment-methods-inner { max-width: 900px; margin: 0 auto; }
+.payment-eyebrow { margin: 0 0 7px; color: #d8a84d; font: 600 10px/1.5 Montserrat, Arial, sans-serif; letter-spacing: 3px; }
+.payment-methods h2 { margin: 0; color: #f5d99e; font: 700 clamp(22px, 3vw, 30px)/1.25 Cinzel, Georgia, serif; }
+.payment-intro { margin: 9px 0 25px; color: #c9bdab; font: 400 13px/1.6 Montserrat, Arial, sans-serif; }
+.payment-method-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.payment-method-card { min-height: 116px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 13px; padding: 18px 10px; border: 1px solid #78531d; border-radius: 13px; background: linear-gradient(145deg, #1b160e, #090909); transition: border-color .2s ease, transform .2s ease, box-shadow .2s ease; }
+.payment-method-card:hover { transform: translateY(-3px); border-color: #ffe1a0; box-shadow: 0 8px 22px #bd812b20; }
+.payment-method-card > img { display: block; width: auto; max-width: 145px; height: 34px; object-fit: contain; }
+.payment-method-card span { color: #f5d99e; font: 600 12px/1.4 Montserrat, Arial, sans-serif; }
+.payment-brand-pair { min-height: 34px; display: flex; align-items: center; justify-content: center; gap: 16px; }
+.payment-brand-pair img { display: block; width: 54px; height: 34px; object-fit: contain; }
+.crypto-brands img { width: 36px; height: 36px; }
+@media (max-width: 680px) {
+  .payment-methods { width: calc(100% - 28px); margin-bottom: 24px; padding: 25px 15px; }
+  .payment-method-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .payment-method-card { min-height: 105px; padding: 15px 8px; }
+}
+
