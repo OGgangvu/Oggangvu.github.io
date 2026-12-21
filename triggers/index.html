@@ -12,37 +12,36 @@
   <style>
     .trigger-hero{
       position:relative;isolation:isolate;overflow:hidden;
-      min-height:650px;display:grid;
-      grid-template-columns:minmax(260px,1fr) minmax(360px,1.2fr) minmax(260px,1fr);
-      align-items:end;gap:0;margin:18px 0 34px;padding:24px 12px 0;
-      background:radial-gradient(ellipse at 50% 42%,#3a250d 0,#120d07 48%,#070707 82%);
-      border:1px solid #78531d;border-radius:20px;
-      box-shadow:0 20px 55px #0009;
+      max-width:1400px;min-height:600px;
+      display:grid;grid-template-columns:minmax(0,1fr) minmax(360px,1.15fr) minmax(0,1fr);
+      align-items:end;gap:18px;margin:18px auto 34px;padding:28px 28px 0;
+      background:radial-gradient(ellipse at 50% 42%,#38240d 0,#120d07 48%,#070707 82%);
+      border:1px solid #78531d;border-radius:20px;box-shadow:0 20px 55px #0009;
     }
     .trigger-avatar{
-      display:block;width:100%;height:630px;object-fit:contain;
-      object-position:center bottom;align-self:end;
-      filter:drop-shadow(0 14px 28px #000d);
+      display:block;width:100%;max-width:390px;height:520px;
+      object-fit:contain;object-position:center bottom;align-self:end;
+      justify-self:center;filter:drop-shadow(0 14px 28px #000d);
+      transform:none!important;
     }
-    .trigger-avatar.male{transform:scale(1.13);transform-origin:bottom center}
-    .trigger-avatar.female{transform:scale(1.2);transform-origin:bottom center}
-    .trigger-copy{position:relative;z-index:1;text-align:center;padding:38px 8px 75px}
-    .trigger-copy h1{font-family:Georgia,serif;font-size:clamp(36px,4.4vw,62px);line-height:1.08;color:#f5d99e;text-shadow:0 3px 25px #d49a3d55;margin:18px 0}
-    .trigger-copy .lead{font-size:18px;color:#e0d4c0}
+    .trigger-copy{position:relative;z-index:1;text-align:center;align-self:center;padding:55px 10px 65px;min-width:0}
+    .trigger-copy h1{font-family:Georgia,serif;font-size:clamp(36px,4vw,60px);line-height:1.08;color:#f5d99e;text-shadow:0 3px 25px #d49a3d55;margin:18px 0}
+    .trigger-copy .lead{font-size:18px;color:#e0d4c0;line-height:1.7}
     .trigger-copy .btn{margin-top:16px}
     .trigger-cards{margin-top:26px}
-    @media(max-width:850px){
-      .trigger-hero{grid-template-columns:1fr 1fr;min-height:unset;padding:8px 8px 0}
-      .trigger-copy{grid-column:1/-1;grid-row:1;padding:38px 12px 8px}
-      .trigger-avatar{height:430px;max-width:100%}
-      .trigger-avatar.male{grid-column:1;grid-row:2;transform:scale(1.08);transform-origin:bottom center}
-      .trigger-avatar.female{grid-column:2;grid-row:2;transform:scale(1.14);transform-origin:bottom center}
+    @media(max-width:900px){
+      .trigger-hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:unset;padding:12px 12px 0;gap:0}
+      .trigger-copy{grid-column:1/-1;grid-row:1;padding:42px 18px 20px}
+      .trigger-avatar{height:390px;max-width:330px}
+      .trigger-avatar.male{grid-column:1;grid-row:2}
+      .trigger-avatar.female{grid-column:2;grid-row:2}
     }
     @media(max-width:520px){
-      .trigger-hero{gap:0}
-      .trigger-avatar{height:300px}
+      .trigger-hero{padding:8px 6px 0}
+      .trigger-copy{padding:34px 12px 12px}
       .trigger-copy h1{font-size:34px}
       .trigger-copy .lead{font-size:15px}
+      .trigger-avatar{height:280px;max-width:100%}
     }
   </style>
 </head>
