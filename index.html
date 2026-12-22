@@ -9,9 +9,9 @@
 
   <title>OG's of IMVU | IMVU Discord Community, BM & Triggers</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <meta name="description" content="Join OG's of IMVU, an 18+ IMVU Discord community for networking, BM discussions, creator topics, product discoveries and trigger-related conversations.">
 
@@ -19,27 +19,26 @@
   <link rel="icon" href="/assets/favicon.svg">
   <link rel="stylesheet" href="/assets/style.css">
 
-  <style>
-    /* Homepage typography - use shared sizing */
+<style>
+  /* Force the selected fonts on the homepage header */
+  header.top .brand,
+  header.top .brand span {
+    font-family: 'Cinzel', serif !important;
+    font-weight: 700 !important;
+    letter-spacing: 1.5px !important;
+  }
 
-    header.top .brand,
-    header.top .brand span {
-      font-family: 'Cinzel', serif !important;
-      font-weight: 700 !important;
-    }
+  header.top nav a {
+    font-family: 'Montserrat', sans-serif !important;
+    font-weight: 500 !important;
+    font-size: 16px !important;
+  }
 
-    header.top nav a {
-      font-family: 'Montserrat', sans-serif !important;
-    }
-
-    /* Discord button colour only */
-
-    header.top nav a.join {
-      background: #5865F2 !important;
-      color: #ffffff !important;
-      border-color: #5865F2 !important;
-    }
-  </style>
+  header.top nav a.join {
+    font-family: 'Montserrat', sans-serif !important;
+    font-weight: 600 !important;
+  }
+</style>
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://oggangvu.github.io/">
@@ -131,25 +130,42 @@
 
 </main>
 
+
+
+<section class="live-reviews" id="customer-reviews" aria-labelledby="live-reviews-title">
+  <div class="live-reviews-inner">
+    <p class="reviews-eyebrow">REAL COMMUNITY FEEDBACK</p>
+    <h2 id="live-reviews-title">Customer Reviews</h2>
+    <p class="reviews-intro">Shared review screenshots from our community.</p>
+    <div class="review-stage" aria-live="polite" aria-atomic="true">
+      <div class="review-loading" id="review-loading">Loading customer reviews…</div>
+      <img id="review-image" alt="Anonymous customer review screenshot" hidden>
+      <p class="review-empty" id="review-empty" hidden>No review screenshots are available right now.</p>
+    </div>
+    <div class="review-controls">
+      <button type="button" id="review-prev" aria-label="Previous review">‹</button>
+      <span id="review-counter">Loading</span>
+      <button type="button" id="review-next" aria-label="Next review">›</button>
+    </div>
+  </div>
+</section>
+<script src="/assets/live-reviews.js" defer></script>
+
 <section class="payment-methods" aria-label="Accepted payment methods">
   <div class="payment-methods-inner">
-
     <p class="payment-eyebrow">SECURE & CONVENIENT</p>
     <h2>Accepted Payment Methods</h2>
     <p class="payment-intro">Multiple payment options for your convenience.</p>
 
     <div class="payment-method-grid">
-
       <div class="payment-method-card">
         <img src="https://cdn.simpleicons.org/cashapp/00D632" alt="Cash App logo" loading="lazy">
         <span>Cash App</span>
       </div>
-
       <div class="payment-method-card">
         <img src="https://cdn.simpleicons.org/paypal/00457C" alt="PayPal logo" loading="lazy">
         <span>PayPal</span>
       </div>
-
       <div class="payment-method-card payment-card-brands">
         <div class="payment-brand-pair">
           <img src="https://cdn.simpleicons.org/visa/FFFFFF" alt="Visa logo" loading="lazy">
@@ -157,7 +173,6 @@
         </div>
         <span>Visa / Mastercard</span>
       </div>
-
       <div class="payment-method-card payment-card-brands">
         <div class="payment-brand-pair crypto-brands">
           <img src="https://cdn.simpleicons.org/bitcoin/F7931A" alt="Bitcoin logo" loading="lazy">
@@ -165,7 +180,6 @@
         </div>
         <span>Crypto</span>
       </div>
-
     </div>
   </div>
 </section>
