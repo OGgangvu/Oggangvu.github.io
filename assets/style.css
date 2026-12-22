@@ -81,3 +81,77 @@ a[href*="discord.com"]:hover {
 @media (max-width: 760px) {
   header nav a[href*="discord.gg"], header nav a[href*="discord.com"] { padding: 9px 15px !important; }
 }
+
+
+/* Fix desktop header: keep Discord button on the same row as navigation */
+@media (min-width: 1100px) {
+  header.top {
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+  }
+  header.top nav {
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: clamp(10px, 1.6vw, 26px) !important;
+    min-width: 0;
+  }
+  header.top nav a[href*="discord.gg"],
+  header.top nav a[href*="discord.com"] {
+    flex: 0 0 auto !important;
+    white-space: nowrap !important;
+    margin: 0 !important;
+  }
+}
+
+
+/* Anonymous live Discord review screenshots */
+.live-reviews {
+  width: min(1080px, calc(100% - 36px));
+  margin: 0 auto 34px;
+  padding: clamp(25px, 4vw, 42px);
+  border: 1px solid #8c6429;
+  border-radius: 18px;
+  background: radial-gradient(ellipse at top, #211608 0%, #100d09 58%, #090807 100%);
+  box-shadow: 0 14px 38px #0008, inset 0 0 28px #bd812b12;
+  text-align: center;
+}
+.live-reviews-inner { max-width: 850px; margin: 0 auto; }
+.reviews-eyebrow { margin: 0 0 7px; color: #d8a84d; font: 600 10px/1.5 Montserrat, Arial, sans-serif; letter-spacing: 3px; }
+.live-reviews h2 { margin: 0; color: #f5d99e; font: 700 clamp(22px, 3vw, 30px)/1.25 Cinzel, Georgia, serif; }
+.reviews-intro { margin: 9px 0 22px; color: #c9bdab; font: 400 13px/1.6 Montserrat, Arial, sans-serif; }
+.review-stage {
+  min-height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  border: 1px solid #78531d;
+  border-radius: 14px;
+  background: #080706;
+}
+#review-image {
+  display: block;
+  max-width: 100%;
+  max-height: 620px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+  opacity: 1;
+  transition: opacity .25s ease;
+}
+#review-image.is-changing { opacity: .15; }
+.review-loading, .review-empty { color: #c9bdab; font: 500 13px Montserrat, Arial, sans-serif; }
+.review-controls { display: flex; align-items: center; justify-content: center; gap: 22px; margin-top: 16px; }
+.review-controls button {
+  width: 38px; height: 38px; border: 1px solid #8c6429; border-radius: 50%;
+  color: #f5d99e; background: #17130d; font-size: 25px; line-height: 1; cursor: pointer;
+}
+.review-controls button:hover { background: #2b1b08; }
+#review-counter { min-width: 76px; color: #c9bdab; font: 500 11px Montserrat, Arial, sans-serif; }
+@media (max-width: 680px) {
+  .live-reviews { width: calc(100% - 28px); margin-bottom: 24px; padding: 25px 15px; }
+  .review-stage { min-height: 170px; padding: 7px; }
+  #review-image { max-height: 480px; }
+}
